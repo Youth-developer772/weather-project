@@ -1,0 +1,14 @@
+.developer_button{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    outline: none;
+    margin: 10px;
+}
+.developer_button > img{
+    width: 30px;
+    height:30px;
+    border-radius: 50%;
+}

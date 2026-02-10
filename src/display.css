@@ -1,0 +1,178 @@
+.card{
+    /* border: 1px solid black; */
+    width: 100%;
+    height: 300px;
+    position: relative;
+    background-color: rgba(156, 211, 236, 0.4);
+}
+
+.imgdes{
+    position: absolute;
+    right: 55%;
+}
+.location{
+    display: flex;
+    align-items: center;
+}
+.png img{
+    width: 100px ;
+    height: 100px;
+    padding: 3px;
+    margin: 0;
+    filter: drop-shadow(
+        10px 8px 2px rgba(86, 224, 206, 0.747)
+    );
+}
+.iconstatus{
+    display: flex;
+    gap: 5px;
+}
+.iconstatus h2{
+    padding: 9px 1px 9px 1px;
+    margin: 2px;
+    font-family: monospace;
+}
+.weatherdescription{
+    margin: 0;
+}
+
+.locationicon{
+    font-size: 20px !important; 
+    margin-bottom: 9px;   
+}
+.cityname{
+   color: aquamarine;
+}
+
+.temperature{
+    /* position: absolute; */
+    /* right: 5%; */
+    /* top: 10%; */
+    width: 160px;
+    height: 60px;
+    background-color: rgba(241, 232, 240, 0.3);
+    font-family: monospace;
+    border-radius: 7px;
+    padding: 3px;
+    box-shadow: 3px 3px 8px green;
+}
+.aqi{
+    /* position: absolute; */
+    /* right: 5%; */
+    width: 160px;
+    height: 60px;
+    /* top:35%; */
+    background-color: rgba(241, 232, 240, 0.3);
+    border-radius: 7px;
+    font-family: monospace;
+    padding: 3px;
+    box-shadow: 3px 3px 8px green;
+}
+.aqi p{
+    padding: 3px;
+    margin: 3px;
+}
+.windcard{
+    /* position: absolute; */
+    /* right: 5%; */
+    /* bottom: 5%; */
+    background-color: rgba(241, 232, 240, 0.3);
+    border-radius: 7px;
+    font-family: monospace;
+    width: 165px;
+    height: 100px;
+    position: relative;
+    padding: 2px;
+    box-shadow: 3px 3px 8px green;
+}
+.windcard h5{
+    margin: 3px;
+    padding: 2px;
+    position: relative;
+}
+.windcard h4 p{
+    position: absolute;
+    right: 2%;
+    color: rgb(38, 0, 255);
+    margin:3px;
+}
+.windcard h4 {
+    margin-top: 5px;
+    padding: 0;
+}
+.datades{
+        width: 180px;
+        height: 260px;
+        display: flex;
+        gap: 5px;
+        flex-direction: column;
+        padding: 2px;
+        position: absolute;
+        right: 0;
+        top: 10%;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        box-shadow: -3px -3px 8px green;
+}
+
+
+.additionaldata::-webkit-scrollbar {
+  display: none;
+}
+.additionaldata div{
+    margin: 0;
+}
+
+@media screen and (min-width:620px) {
+    .imgdes{
+        right: 45%;
+    }
+    .datades{
+        width: 180px;
+        height: 260px ;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 10%;
+        box-shadow: -3px 3px 8px green;
+        position: absolute;
+        left: 1%;
+        top: 5%;
+    }
+    .additionaldatacontainer{
+        position: absolute;
+        right: 5%;
+        height: 220px ;
+        width: 40%;
+        top: 5%;
+        display: block !important;
+    }
+    .additionaldatacontainer h3{
+        font-family: 'Courier New', Courier, monospace;
+        font-style: italic;
+        padding: 0 4px 0 4px;
+        margin-bottom: 5px;
+        width: auto;
+        font-size: medium;
+        transform: skewX(40deg);
+    }
+    .detail {
+        width: 150px;
+        white-space: nowrap;
+        background-color: aquamarine;
+        transform: skewX(-40deg);
+        margin-left: 5px;
+    }
+    .additionaldata{
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 2px;
+    padding: 5px;
+    box-shadow: 3px 3px 8px green;
+    height: 210px !important;
+    overflow-y: scroll;
+    }
+    
+}

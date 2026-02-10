@@ -1,0 +1,55 @@
+.additionaldatacontainer h3{
+        font-family: 'Courier New', Courier, monospace;
+        font-style: italic;
+        padding: 0 4px 0 4px;
+        margin-bottom: 5px;
+        width: auto;
+        font-size: medium;
+        transform: skewX(40deg);
+    }
+    .details {
+        width: 150px;
+        white-space: nowrap;
+        background-color: aquamarine;
+        transform: skewX(-40deg);
+        margin-left: 5px;
+    }
+.additionaldata{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 5px;
+    padding: 5px;
+    box-shadow: 3px 3px 8px green;
+    height: auto;
+    overflow-y: scroll;
+    }
+    .additionaldata div{
+    display: flex;
+    margin: 0;
+    flex-direction: row;
+    padding: 0;
+    background-color: rgba(241, 232, 240, 0.3);
+    border-radius: 10px;
+    box-shadow: -2px -2px 5px green;
+    font-family: 'Courier New', Courier, monospace;
+    white-space: nowrap;
+    letter-spacing: -1px;
+    height: 30px;
+    align-items: center;
+    justify-content: space-between;
+    }
+    .additionaldata h4{
+        padding: 3px 1em 3px 1em ;
+        margin: 0;
+    }
+    
+        /* padding: 7px;
+        margin: 3px;
+        background-color: rgba(241, 232, 240, 0.3);
+        border-radius: 10px;
+        box-shadow: -2px -2px 5px green;
+        font-family: 'Courier New', Courier, monospace;
+        white-space: nowrap;
+        letter-spacing: -1px; */
+    

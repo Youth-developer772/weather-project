@@ -1,0 +1,36 @@
+.forecastcard{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px,1fr));
+    /* background-color: rgba(216, 156, 82, 0.801); */
+}
+.forecastdata{
+    margin: 3px;
+    padding: 1px;
+    height: 100px;
+    background-color: rgba(108, 176, 179,0.7);
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: -3px 3px 8px green;
+    position: relative;
+    letter-spacing: -1px;
+}
+
+.forecastdata >*{
+    margin: 0;
+    padding: 0;
+}
+.forecastdata img{
+    width: 40px;
+    height: 35px;
+}
+.forecastdata span{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    padding: 4px 7px 4px 7px;
+    background-color:rgba(255, 255, 255, 0.205);
+    border-radius: 50%;
+    color: rgba(108, 176, 179);
+}

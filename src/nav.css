@@ -1,0 +1,20 @@
+a{
+    text-decoration: none;
+}
+a .active{
+    background-color: green;
+}
+.menucontent div :hover{
+    background-color: gray;
+}
+.menucontent div{
+    width: 100%;
+}
+.detail{
+    display: none;
+}
+@media screen and (max-width:620px) {
+    .detail{
+        display: block;
+    }
+}

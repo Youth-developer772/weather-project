@@ -1,0 +1,31 @@
+.sideBarcontainer{
+    display: flex;
+    gap: 2px;
+    position: absolute;
+    left: 45px;
+    top: 0;
+}
+input[type="search"]{
+    height: 32.3px;
+}
+
+.menucontent{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 3px;
+    border: 1px solid black;
+    width: 160px;
+    /* background-color: rgba(108, 176, 179,0.7); */
+    background-color: rgba(185, 216, 243);
+    box-shadow: 3px 3px 8px green;
+    position: absolute;
+    z-index: 4;
+    transition: ease-out 1s;
+}
+.menucontent div button {
+    display: flex;;
+    align-items: center;
+    border: none;
+    background-color: inherit;
+}
